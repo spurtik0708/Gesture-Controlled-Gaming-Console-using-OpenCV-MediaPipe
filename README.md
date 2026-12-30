@@ -6,7 +6,8 @@ Hand-gesture game control with computer vision.
 ![Author](https://img.shields.io/badge/author-Spurthik%20Gurram-blue)
 
 ## Live demo
-See portfolio: https://spurthik.onrender.com/
+Live: https://spurtik0708.github.io/Gesture-Controlled-Gaming-Console-using-OpenCV-MediaPipe/
+Portfolio: https://spurthik.onrender.com/
 
 ## Features
 - MediaPipe landmarks
