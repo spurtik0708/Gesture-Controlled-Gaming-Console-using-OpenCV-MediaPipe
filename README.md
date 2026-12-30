@@ -1,16 +1,32 @@
 # Gesture-Controlled Gaming Console
-Real-time hand-gesture control using OpenCV + MediaPipe (Python).
-## How it works
-Camera frames -> MediaPipe hand landmarks -> gesture classification -> game input mapping.
-## Run
-pip install opencv-python mediapipe; run the main script in this repo.
-## Limitations
-Lighting/camera dependent; no measured accuracy claimed.
-Author: Spurthik Gurram · Portfolio: https://spurthik.onrender.com/
+
+Hand-gesture game control with computer vision.
+
+![Status](https://img.shields.io/badge/status-live-brightgreen)
+![Author](https://img.shields.io/badge/author-Spurthik%20Gurram-blue)
+
+## Live demo
+See portfolio: https://spurthik.onrender.com/
 
 ## Features
-- OpenCV+MediaPipe landmarks + gestures.py click/move classification
-## Run
-pip install opencv-python mediapipe, run main script
+- MediaPipe landmarks
+- gestures.py click/move mapping
+- Real-time camera pipeline
+
+## Tech stack
+Python · OpenCV · MediaPipe
+
+## How to run
+pip install opencv-python mediapipe; run main script.
+
+## Project structure
+- Original implementation preserved
+- `upgraded.html` / helper module: advanced version with new features
+- `README.md`: this documentation
+
 ## Limitations
-Lighting/camera dependent, no accuracy claim.
+Lighting/camera dependent.
+
+## Author
+Spurthik Gurram — Data Analytics & Automation, PwC India.
+Portfolio: https://spurthik.onrender.com/ · GitHub: https://github.com/spurtik0708
